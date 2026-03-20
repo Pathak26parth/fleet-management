@@ -12,6 +12,7 @@
     "lint:fix": "eslint src/ --fix"
   },
   "dependencies": {
+    "@json2csv/plainjs": "^7.0.6",
     "bcryptjs": "^2.4.3",
     "cors": "^2.8.5",
     "dotenv": "^16.4.5",
@@ -19,11 +20,11 @@
     "express-rate-limit": "^7.4.0",
     "helmet": "^7.1.0",
     "joi": "^17.13.3",
+    "json2csv": "^6.0.0-alpha.2",
     "jsonwebtoken": "^9.0.2",
     "morgan": "^1.10.0",
-    "pg": "^8.13.0",
     "pdfkit": "^0.15.0",
-    "json2csv": "^6.0.0-alpha.2",
+    "pg": "^8.13.0",
     "socket.io": "^4.8.0",
     "uuid": "^10.0.0"
   },
